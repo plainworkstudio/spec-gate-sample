@@ -1,0 +1,26 @@
+# Copy to .github/workflows/spec-gate.yml in a repo that contains action.yml
+# at its root (or change `uses:` to ./.github/actions/spec-gate).
+name: API contract gate (spec-gate demo)
+
+on:
+  pull_request:
+    paths:
+      - 'openapi/**'
+      - 'waivers.json'
+
+jobs:
+  breaking-change-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run spec-gate on the demo fixtures
+        uses: ./
+        with:
+          baseline: fixtures/v1.0.json
+          head: fixtures/v1.1.json
+          waivers: fixtures/waivers.json
+          out-md: breaking.md
+          out-json: report.json
+          fail-on-breaking: 'true'
+        # The action already appends breaking.md to $GITHUB_STEP_SUMMARY.
