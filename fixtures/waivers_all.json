@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "note": "Synthetic approval trail for the demo fixtures only. Not real approvals.",
+  "waivers": [
+    {
+      "id": "ENUM_NARROWED:GET:/pets:200:items:[]:status",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "METHOD_REMOVED:DELETE:/pets/{petId}",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "NULLABLE_WIDENED:GET:/pets:200:items:[]:age",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "PARAMETER_ADDED_REQUIRED:GET:/pets:query:limit",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "PARAMETER_BECAME_REQUIRED:GET:/pets:query:tag",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "PARAMETER_TYPE_CHANGED:GET:/pets:query:tag",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "PATH_REMOVED:/legacy",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "PROPERTY_TYPE_CHANGED:GET:/pets:200:items:[]:id",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "PROPERTY_TYPE_CHANGED:POST:/pets:age",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "REQUEST_BODY_REQUIRED_ADDED:POST:/pets",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "REQUEST_BODY_REQUIRED_FIELD_ADDED:POST:/pets:birthdate",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "RESPONSE_PROPERTY_REMOVED:GET:/pets:200:items:[]:nickname",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "RESPONSE_REMOVED:PATCH:/pets/{petId}:202",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    },
+    {
+      "id": "SECURITY_REQUIREMENT_ADDED:GET:/pets/{petId}:bearerAuth",
+      "approved_by": "Demo API owner",
+      "reason": "Synthetic demo approval for the fixture regression suite",
+      "ticket": "DEMO-001",
+      "expires": "2099-12-31"
+    }
+  ]
+}

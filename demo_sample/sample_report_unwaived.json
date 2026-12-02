@@ -1,0 +1,207 @@
+{
+  "baseline": "fixtures/v1.0.json",
+  "changes": [
+    {
+      "classification": "ADDITIVE",
+      "id": "ENDPOINT_ADDED:GET:/health",
+      "location": "GET /health",
+      "message": "New endpoint GET '/health' was added.",
+      "rule": "ENDPOINT_ADDED",
+      "status": "ADDITIVE",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "ENUM_NARROWED:GET:/pets:200:items:[]:status",
+      "location": "GET /pets :: 200 application/json :: items[] :: status",
+      "message": "Response property 'status' enum narrowed: values were removed (\"pending\").",
+      "rule": "ENUM_NARROWED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "METHOD_REMOVED:DELETE:/pets/{petId}",
+      "location": "DELETE /pets/{petId}",
+      "message": "HTTP method DELETE was removed from '/pets/{petId}'.",
+      "rule": "METHOD_REMOVED",
+      "status": "WAIVED",
+      "waiver": {
+        "approved_by": "Demo Platform Lead",
+        "expires": "2099-12-31",
+        "id": "METHOD_REMOVED:DELETE:/pets/{petId}",
+        "reason": "Removed after a 90-day deprecation notice in the synthetic fixture",
+        "ticket": "API-142"
+      }
+    },
+    {
+      "classification": "BREAKING",
+      "id": "NULLABLE_WIDENED:GET:/pets:200:items:[]:age",
+      "location": "GET /pets :: 200 application/json :: items[] :: age",
+      "message": "Response property 'age' now allows null; consumers must handle it.",
+      "rule": "NULLABLE_WIDENED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "ADDITIVE",
+      "id": "OPTIONAL_PARAMETER_ADDED:GET:/pets:query:sort",
+      "location": "GET /pets :: query sort",
+      "message": "New optional query parameter 'sort' was added.",
+      "rule": "OPTIONAL_PARAMETER_ADDED",
+      "status": "ADDITIVE",
+      "waiver": null
+    },
+    {
+      "classification": "ADDITIVE",
+      "id": "OPTIONAL_REQUEST_FIELD_ADDED:POST:/pets:color",
+      "location": "POST /pets :: requestBody application/json :: color",
+      "message": "Optional request field 'color' was added.",
+      "rule": "OPTIONAL_REQUEST_FIELD_ADDED",
+      "status": "ADDITIVE",
+      "waiver": null
+    },
+    {
+      "classification": "ADDITIVE",
+      "id": "OPTIONAL_RESPONSE_FIELD_ADDED:GET:/pets:200:items:[]:createdAt",
+      "location": "GET /pets :: 200 application/json :: items[] :: createdAt",
+      "message": "Optional response field 'createdAt' was added.",
+      "rule": "OPTIONAL_RESPONSE_FIELD_ADDED",
+      "status": "ADDITIVE",
+      "waiver": null
+    },
+    {
+      "classification": "ADDITIVE",
+      "id": "OPTIONAL_RESPONSE_FIELD_ADDED:PATCH:/pets/{petId}:200:updatedAt",
+      "location": "PATCH /pets/{petId} :: 200 application/json :: updatedAt",
+      "message": "Optional response field 'updatedAt' was added.",
+      "rule": "OPTIONAL_RESPONSE_FIELD_ADDED",
+      "status": "ADDITIVE",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "PARAMETER_ADDED_REQUIRED:GET:/pets:query:limit",
+      "location": "GET /pets :: query limit",
+      "message": "New required query parameter 'limit' was added.",
+      "rule": "PARAMETER_ADDED_REQUIRED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "PARAMETER_BECAME_REQUIRED:GET:/pets:query:tag",
+      "location": "GET /pets :: query tag",
+      "message": "query parameter 'tag' changed from optional to required.",
+      "rule": "PARAMETER_BECAME_REQUIRED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "PARAMETER_TYPE_CHANGED:GET:/pets:query:tag",
+      "location": "GET /pets :: query tag",
+      "message": "Type of query parameter 'tag' changed from string to integer.",
+      "rule": "PARAMETER_TYPE_CHANGED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "PATH_REMOVED:/legacy",
+      "location": "path /legacy",
+      "message": "Path '/legacy' was removed.",
+      "rule": "PATH_REMOVED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "PROPERTY_TYPE_CHANGED:GET:/pets:200:items:[]:id",
+      "location": "GET /pets :: 200 application/json :: items[] :: id",
+      "message": "Type of 'id' changed from string to integer.",
+      "rule": "PROPERTY_TYPE_CHANGED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "PROPERTY_TYPE_CHANGED:POST:/pets:age",
+      "location": "POST /pets :: requestBody application/json :: age",
+      "message": "Type of 'age' changed from integer to string.",
+      "rule": "PROPERTY_TYPE_CHANGED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "REQUEST_BODY_REQUIRED_ADDED:POST:/pets",
+      "location": "POST /pets :: requestBody",
+      "message": "Request body changed from optional to required.",
+      "rule": "REQUEST_BODY_REQUIRED_ADDED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "REQUEST_BODY_REQUIRED_FIELD_ADDED:POST:/pets:birthdate",
+      "location": "POST /pets :: requestBody application/json :: birthdate",
+      "message": "Required request body field 'birthdate' was added.",
+      "rule": "REQUEST_BODY_REQUIRED_FIELD_ADDED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "RESPONSE_PROPERTY_REMOVED:GET:/pets:200:items:[]:nickname",
+      "location": "GET /pets :: 200 application/json :: items[] :: nickname",
+      "message": "Response property 'nickname' was removed. Clients may still read it.",
+      "rule": "RESPONSE_PROPERTY_REMOVED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "RESPONSE_REMOVED:PATCH:/pets/{petId}:202",
+      "location": "PATCH /pets/{petId} :: 202",
+      "message": "Response status code 202 was removed (2xx responses are part of the client contract).",
+      "rule": "RESPONSE_REMOVED",
+      "status": "BREAKING",
+      "waiver": null
+    },
+    {
+      "classification": "BREAKING",
+      "id": "SECURITY_REQUIREMENT_ADDED:GET:/pets/{petId}:bearerAuth",
+      "location": "GET /pets/{petId}",
+      "message": "New security requirement added: bearerAuth.",
+      "rule": "SECURITY_REQUIREMENT_ADDED",
+      "status": "BREAKING",
+      "waiver": null
+    }
+  ],
+  "head": "fixtures/v1.1.json",
+  "notes": [],
+  "summary": {
+    "additive": 5,
+    "breaking": 14,
+    "non_breaking": 0,
+    "total": 19,
+    "unwaived_breaking": 13,
+    "waived": 1
+  },
+  "tool": "spec-gate",
+  "version": "1.0.0",
+  "waiver_notes": {
+    "expired": [
+      {
+        "approved_by": "Demo Platform Lead",
+        "expires": "2020-01-01",
+        "id": "PATH_REMOVED:/legacy",
+        "reason": "This deliberate expired waiver demonstrates CI failure after expiry",
+        "ticket": "API-143"
+      }
+    ],
+    "unused_ids": []
+  },
+  "waivers": "fixtures/waivers.json"
+}
